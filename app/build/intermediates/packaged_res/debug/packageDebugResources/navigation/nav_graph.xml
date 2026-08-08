@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_currency_list">
+
+    <fragment
+        android:id="@+id/nav_currency_list"
+        android:name="uz.cbu.converter.ui.currency.CurrencyListFragment"
+        android:label="Kurslar">
+        <action
+            android:id="@+id/action_currencyList_to_converter"
+            app:destination="@id/nav_converter" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_converter"
+        android:name="uz.cbu.converter.ui.converter.ConverterFragment"
+        android:label="Konverter">
+        <argument
+            android:name="currencyCode"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+</navigation>

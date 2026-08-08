@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Valyuta</string>
+    <string name="title_rates">Kurslar</string>
+    <string name="title_converter">Konverter</string>
+    <string name="search_hint">Valyuta qidirish...</string>
+    <string name="you_send">Siz berasiz</string>
+    <string name="you_receive">Siz olasiz</string>
+    <string name="swap">Almashtirish</string>
+    <string name="select_currency">Valyutani tanlang</string>
+    <string name="last_update">Oxirgi yangilanish</string>
+    <string name="no_internet">Internet aloqasi yo\'q</string>
+    <string name="loading">Yuklanmoqda...</string>
+    <string name="error_loading">Ma\'lumotlarni yuklashda xatolik</string>
+    <string name="popular_currencies">Mashhur valyutalar</string>
+    <string name="all_currencies">Barcha valyutalar</string>
+    <string name="central_bank_rates">Markaziy bank kurslari</string>
+    <string name="exchange_rate">Kurs</string>
+    <string name="today">Bugun</string>
+</resources>

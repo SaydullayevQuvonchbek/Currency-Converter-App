@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_currency_list"
+        android:icon="@drawable/ic_rates"
+        android:title="@string/title_rates" />
+    <item
+        android:id="@+id/nav_converter"
+        android:icon="@drawable/ic_converter"
+        android:title="@string/title_converter" />
+</menu>

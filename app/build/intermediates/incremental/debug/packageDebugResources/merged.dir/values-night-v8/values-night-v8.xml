@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0D1117</color>
+    <color name="card_stroke">#30363D</color>
+    <color name="divider">#21262D</color>
+    <color name="error">#F85149</color>
+    <color name="nav_bar">#0D1117</color>
+    <color name="primary">#58A6FF</color>
+    <color name="primary_variant">#388BFD</color>
+    <color name="ripple">#3358A6FF</color>
+    <color name="search_bg">#0D1117</color>
+    <color name="secondary">#3FB950</color>
+    <color name="shimmer_base">#161B22</color>
+    <color name="shimmer_highlight">#1C2333</color>
+    <color name="status_bar">#0D1117</color>
+    <color name="surface">#161B22</color>
+    <color name="surface_variant">#1C2333</color>
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="text_tertiary">#484F58</color>
+</resources>
